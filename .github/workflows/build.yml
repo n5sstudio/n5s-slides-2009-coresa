@@ -19,15 +19,26 @@ permissions:
 jobs:
   build:
     runs-on: ubuntu-24.04
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v7
 
-      - name: Installer TeX Live et Ghostscript
+      # TeX Live minimal (paquets listés dans .github/tl_packages), mis en
+      # cache : quelques minutes au premier run, quelques secondes ensuite.
+      - name: Installer TeX Live
+        uses: TeX-Live/setup-texlive-action@v4
+        with:
+          package-file: .github/tl_packages
+
+      # ps2pdf vient de Ghostscript, absent de TeX Live sous Linux. On coupe
+      # la mise à jour de man-db, très lente sur les runners GitHub.
+      - name: Installer Ghostscript
         run: |
-          sudo apt-get update
-          sudo apt-get install -y --no-install-recommends \
-            texlive-latex-recommended texlive-latex-extra \
-            texlive-fonts-recommended texlive-lang-french ghostscript
+          if ! command -v ps2pdf >/dev/null; then
+            sudo rm -f /var/lib/man-db/auto-update
+            sudo apt-get update
+            sudo apt-get install -y --no-install-recommends ghostscript
+          fi
 
       # Mêmes étapes que build.bat (Windows).
       - name: Compiler presentation.pdf (pdflatex x2)

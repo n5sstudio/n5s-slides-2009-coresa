@@ -1,0 +1,23 @@
+# Paquets TeX Live nécessaires (relevés dans les .log de compilation).
+# collection-latex inclut collection-basic (pdftex, dvips, cm, amsfonts...).
+collection-latex
+
+# Beamer
+beamer
+pgf
+translator
+xcolor
+sansmathaccent
+
+# Paquets utilisés par les sources
+babel-french
+hyphen-french
+subfigure
+pdfpages
+eso-pic
+pdflscape
+geometry
+carlisle
+koma-script
+epstopdf-pkg
+arabi
