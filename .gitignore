@@ -1,0 +1,29 @@
+# Dossier de compilation (build.bat)
+/build/
+/dist/
+
+# PDF générés par build.bat
+/coresa2009-presentation-tournier.pdf
+/coresa2009-extra-tournier.pdf
+
+# Fichiers intermédiaires LaTeX / Beamer (compilation manuelle hors build.bat)
+*.aux
+*.log
+*.nav
+*.out
+*.snm
+*.toc
+*.vrb
+*.dvi
+/*.ps
+*.synctex.gz
+*.fdb_latexmk
+*.fls
+
+# Éditeurs et système
+*~
+*.bak
+*.swp
+.vscode/
+Thumbs.db
+desktop.ini
