@@ -1,0 +1,53 @@
+\begin{frame}
+	\frametitle{Supports d'insertion}
+	\begin{block}{Support d'insertion}
+		C'est l'ensemble des sous-bandes utilisées pour l'insertion du message. Nous en définissons trois types :
+		\begin{itemize}
+			\item Supports séparés ;
+			\item Supports emboités ;
+			\item Supports glissants.
+		\end{itemize}
+	\end{block}
+\end{frame}
+
+\begin{frame}
+	\frametitle{Supports d'insertion}
+	\begin{figure}
+		\centering
+		\subfigure[Supp(1)]{\includegraphics[width=3cm]{./img/separe1.jpg}}
+		\subfigure[Supp(2)]{\includegraphics[width=3cm]{./img/separe2.jpg}}
+		\subfigure[Supp(3)]{\includegraphics[width=3cm]{./img/separe3.jpg}}
+		\caption{Supports séparés}
+	\end{figure}
+	\begin{equation*}
+		Supp(i) = X_{n - i + 1}~(avec~X_i = \{HH_i, HL_i, LH_i\})
+	\end{equation*}
+\end{frame}
+
+\begin{frame}
+	\frametitle{Supports d'insertion}
+	\begin{figure}
+		\centering
+		\subfigure[Supp(1)]{\includegraphics[width=3cm]{./img/emboite1.jpg}}
+		\subfigure[Supp(2)]{\includegraphics[width=3cm]{./img/emboite2.jpg}}
+		\subfigure[Supp(3)]{\includegraphics[width=3cm]{./img/emboite3.jpg}}
+		\caption{Supports emboités}
+	\end{figure}
+	\begin{equation*}
+		Supp(i) = \bigcup_{j = 1}^{i}  X_{n - j + 1}~(avec~X_i = \{HH_i, HL_i, LH_i\}).
+	\end{equation*}
+\end{frame}
+
+\begin{frame}
+	\frametitle{Supports d'insertion}
+	\begin{figure}
+		\centering
+		\subfigure[Supp(1)]{\includegraphics[width=3cm]{./img/glissant1.jpg}}
+		\subfigure[Supp(2)]{\includegraphics[width=3cm]{./img/glissant2.jpg}}
+		\subfigure[Supp(3)]{\includegraphics[width=3cm]{./img/glissant3.jpg}}
+		\caption{Supports glissants $(p = 1)$}
+	\end{figure}	
+	\begin{equation*}
+		Supp(i) = \bigcup_{j = i}^{i + p}  X_{n - j + 1}~(avec~X_i = \{HH_i, HL_i, LH_i\}).
+	\end{equation*}
+\end{frame}

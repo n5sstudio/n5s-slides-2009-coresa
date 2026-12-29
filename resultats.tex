@@ -1,0 +1,81 @@
+\documentclass{beamer}
+
+% ECRIRE EN FRANCAIS
+\usepackage[french]{babel}
+\usepackage[utf8]{inputenc}
+
+% ECRIRE EN COULEUR
+\usepackage{color}
+
+% ECRIRE DES FORMULES
+\usepackage{amsmath}
+\usepackage{amssymb}
+
+\usepackage{subfigure}
+
+
+\mode<presentation>
+{
+	\usetheme{Berlin}
+	\setbeamercovered{transparent}
+	\useoutertheme{infolines}
+}
+
+\title[Tatouage hiérarchique] {\textbf{Tatouage hiérarchique d'un message hiérarchisé}}
+\subtitle{en vue du tatouage sur vidéos}
+
+\author[N. TOURNIER]{\underline{N. \textsc{Tournier}}, M. \textsc{Chaumont} et W. \textsc{Puech}}
+\institute[UM2 - LIRMM - CNRS]{
+	\includegraphics[height=20mm]{img/lirmm.jpg}
+	~~~~~\includegraphics[height=20mm]{img/um2.png}
+	~~~~~\includegraphics[height=20mm]{img/cnrs.jpg}
+}
+\date[20 Mars 2009]{\textbf{CO}mpression et \textbf{RE}presentation des \textbf{S}ignaux \textbf{A}udiovisuels \\
+\large{20 Mars 2009}}
+
+\AtBeginSection[]
+{
+	\begin{frame}<beamer>
+		\frametitle{Plan}
+		\tableofcontents[currentsection,currentsubsection]
+	\end{frame}
+}
+
+\AtBeginSubsection[]
+{
+	\begin{frame}<beamer>
+		\frametitle{Plan}
+		\tableofcontents[currentsection,currentsubsection]
+	\end{frame}
+}
+
+\begin{document}
+
+\begin{frame}
+	\frametitle{Résultats - Filtrage gaussien}
+	\begin{figure}
+		\center
+		\includegraphics[width=9.5cm]{./img/attack_filtering}
+		\caption{BER en fonction de l'écart-type lors du filtre gaussien.}
+	\end{figure}
+\end{frame}
+
+\begin{frame}
+	\frametitle{Résultats - Attaques valumétriques}
+	\begin{figure}
+		\center
+		\includegraphics[width=9.5cm]{./img/attack_valumetric}
+		\caption{BER en fonction du facteur valumétrique.}
+	\end{figure}
+\end{frame}
+
+\begin{frame}
+	\frametitle{Résultats - Compression JPEG}
+	\begin{figure}
+		\center
+		\includegraphics[width=9.5cm]{./img/attack_jpg}
+		\caption{BER en fonction du facteur de qualité JPEG.}
+	\end{figure}
+\end{frame}
+
+\end{document}

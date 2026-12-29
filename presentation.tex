@@ -1,0 +1,93 @@
+\documentclass{beamer}
+
+% ECRIRE EN FRANCAIS
+\usepackage[french]{babel}
+\usepackage[utf8]{inputenc}
+
+% ECRIRE EN COULEUR
+\usepackage{color}
+
+% ECRIRE DES FORMULES
+\usepackage{amsmath}
+\usepackage{amssymb}
+
+\usepackage{subfigure}
+
+\usepackage{pdfpages}
+
+
+\mode<presentation>
+{
+	\usetheme{Pittsburgh}
+	\setbeamercovered{transparent}
+	\useoutertheme{infolines}
+}
+
+\title[Tatouage hiérarchique] {\textbf{Tatouage hiérarchique d'un message hiérarchisé}}
+\subtitle{en vue du tatouage sur vidéos}
+
+\author[N. TOURNIER]{\underline{N. \textsc{Tournier}}, M. \textsc{Chaumont} et W. \textsc{Puech}}
+\institute[UM2 - LIRMM - CNRS]{
+	\includegraphics[height=20mm]{img/lirmm.jpg}
+	~~~~~\includegraphics[height=20mm]{img/um2.png}
+	~~~~~\includegraphics[height=20mm]{img/cnrs.jpg}
+}
+\date[20 Mars 2009]{\textbf{CO}mpression et \textbf{RE}presentation des \textbf{S}ignaux \textbf{A}udiovisuels \\
+\large{20 Mars 2009}}
+
+\begin{document}
+
+	\begin{frame}
+		\titlepage
+	\end{frame}
+
+	\begin{frame}
+		\frametitle{Plan}
+		\tableofcontents
+	\end{frame}
+
+\section{Introduction}
+\input{diapos/introduction}
+
+\section{Définitions}
+
+	\subsection{Document hiérarchique}
+	\input{diapos/definitionsDocumentHierarchique}
+
+	\subsection{Message hiérarchisé}
+	\input{diapos/definitionsMessageHierarchise}
+	
+	\subsection{Tatouage et tatouage hiérarchique}
+	\input{diapos/definitionsTatouageHierarchique}
+	
+\section{Tatouage hiérarchique d'un message hiérarchisé}
+
+	\begin{frame}
+		\frametitle{Méthode de tatouage}
+		\begin{block}{Méthode de tatouage}
+			\begin{itemize}
+				\item Décomposition en ondelettes ;
+				\item Sélection des supports ;
+				\item Insertion du message.
+			\end{itemize}
+		\end{block}
+	\end{frame}
+
+	\subsection{Décomposition en ondelettes}
+	\input{diapos/tatouageOndelettes}
+
+	\subsection{Sélection des supports d'insertion}
+	\input{diapos/tatouageSupports}
+	
+	\subsection{Méthode d'insertion}
+	\input{diapos/tatouageInsertion}
+
+
+
+\section{Résultats expérimentaux}
+\input{diapos/resultats}
+
+\section{Conclusion}
+\input{diapos/conclusion}
+
+\end{document}

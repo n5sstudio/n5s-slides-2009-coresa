@@ -1,0 +1,62 @@
+\begin{frame}
+	\frametitle{Résultats}
+	\begin{block}{Objectifs}
+		Mesurer la robustesse des marques à certaines attaques :
+		\begin{itemize}
+			\item Ajout de bruit gaussien additif ;
+			\item Filtrage gaussien ;
+			\item Attaques valumétriques ;
+			\item Compression JPEG.
+		\end{itemize}
+	\end{block}
+\end{frame}
+
+\begin{frame}
+	\frametitle{Résultats}
+	\begin{block}{Conditions Expérimentales}
+		Expériences réalisées dans les conditions suivantes :
+		\begin{itemize}
+			\item $100$ images ($512$ $\times$ $512$)
+			\item $192$ bits insérés à un PSNR de $45dB$
+			\item Images décomposées en ondelettes sur $2$ niveaux
+			\item Comparaison entre les supports séparés et emboités (96 bits insérés par support)
+		\end{itemize}
+	\end{block}
+\end{frame}
+
+\begin{frame}
+	\frametitle{Résultats - Bruit additif}
+	\begin{block}{Ajout de bruit gaussien additif}
+		$BER = 0\%$ pour $\sigma \in \{0 ; 10\}$ : Aucune perte. \\
+		BER = Nombre de bits erronés à la detection / Nombre de bits insérés.
+	\end{block}
+\end{frame}
+
+\begin{frame}
+	\frametitle{Résultats - Filtrage gaussien}
+	\begin{figure}
+		\center
+		\includegraphics[width=9.5cm]{./img/filtre.png}
+		\caption{BER en fonction de l'écart-type lors du filtre gaussien.}
+	\end{figure}
+\end{frame}
+
+\begin{frame}
+	\frametitle{Résultats - Attaques valumétriques}
+	\begin{figure}
+		\center
+		\includegraphics[width=9.5cm]{./img/value.png}
+		\caption{BER en fonction du facteur valumétrique.}
+	\end{figure}
+\end{frame}
+
+\begin{frame}
+	\frametitle{Résultats - Compression JPEG}
+	\begin{figure}
+		\center
+		\includegraphics[width=9.5cm]{./img/jpeg.png}
+		\caption{BER en fonction du facteur de qualité JPEG.}
+	\end{figure}
+\end{frame}
+
+
